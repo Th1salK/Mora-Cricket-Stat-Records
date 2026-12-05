@@ -253,8 +253,8 @@ Figma frame names are in brackets. "Data" names the function in `src/lib/queries
 
 ### 8.3 Match detail `/matches/[id]` [Desktop / Match Detail, Mobile / Match Detail]
 - Back link "Back to matches" + Share button (copies URL).
-- **Match header** panel (radius 20px, deep-navy gradient from Figma): format badge, date, venue, toss line · Mora (avatar, name, score Stat L, overs + run rate) vs Opposition (same, right-aligned) · result strip ("Mora CC won by 16 runs").
-- Tabs: "Mora CC innings" · "<Opponent> innings" · "Match info".
+- **Match header** panel (radius 20px, deep-navy gradient from Figma): format badge, date, venue, toss line · Mora (avatar, name, score Stat L, overs + run rate) vs Opposition (same, right-aligned) · result strip ("University of Moratuwa won by 16 runs").
+- Tabs: "University of Moratuwa innings" · "<Opponent> innings" · "Match info".
   - **Mora innings:** Batting table (Batter + dismissal line, R, B, 4s, 6s, SR; not-out names in teal with "not out"), extras line ("Extras 19 (w 11, nb 4, lb 4)") and total. Order rows by batting position when known, otherwise as stored. There is no "Did not bat" list (those players are not saved).
   - **Opponent innings:** their total, extras and **Mora's bowling** (Bowler, O, M, R, W, Econ, Wd, NB). We do **not** store opposition batters — show a one-line note instead of a table.
 - Side column: **Match highlights** (Top scorer, Best bowling, plus one more stat we can compute, e.g. Most sixes) and **Match info** (Format, Venue, Toss, Source: imported/manual).
@@ -364,7 +364,7 @@ The images contain sample data (e.g. shirt numbers, player of the match). §10 a
 | Score | runs/wickets + overs | "214/8 (50.0)"; "198/10" = all out |
 | Batter line in scorecards | runs (balls) | "72 (88)" |
 | Dismissal text | from `dismissal {type, fielder, bowler}`: bowled "b B", caught "c F b B" ("c & b B" when F = B), lbw "lbw b B", stumped "st F b B", run out "run out (F)", hit wicket "hit wicket b B", not out / retired hurt / retired out as words. No dismissal stored (old match) → "out" or "not out" from `out` | "c Rahman b Fazil" |
-| Team name | "Mora CC" in match contexts; opponent from `match.opponent` | |
+| Team name | "University of Moratuwa" in match contexts; opponent from `match.opponent` | |
 | Dates | long: "Sat, 28 Mar 2026"; table: "28 Mar 2026"; compact: "28 Mar" | Always Asia/Colombo, from the UTC match date |
 | Large numbers | thousands separator | "1,899" |
 | Percentages | whole number + % | "67%" |
@@ -417,7 +417,7 @@ If any of these become real (new optional fields), update this table first.
 
 - Short, plain, friendly. Sentence case for everything except Jersey 25 titles (uppercase) and format names.
 - Use cricket words the team uses: innings, wickets, overs, figures, not out, five-for.
-- "Mora CC" for the team in match contexts; "Mora Cricket" for the site.
+- "University of Moratuwa" for the team in match contexts; "Mora Cricket" for the site.
 - Empty states say what's missing and what to do: "No Div 3 matches this season yet."
 - Errors say what happened and the next step, in the importer's existing wording.
 

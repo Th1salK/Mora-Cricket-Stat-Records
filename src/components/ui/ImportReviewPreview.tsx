@@ -13,7 +13,7 @@ const initialDraft: Draft = {
   unreadable: [],
   innings: [
     {
-      battingTeam: 'Mora CC', side: 'mora', total: { runs: 6, wickets: 0, overs: '1.0' },
+      battingTeam: 'University of Moratuwa', side: 'mora', total: { runs: 6, wickets: 0, overs: '1.0' },
       extras: { byes: 0, legByes: 0, wides: 0, noBalls: 0, penalty: 0 },
       batting: [{ name: 'Sample Player', howOut: 'not out', runs: 6, balls: 6, fours: 1, sixes: 0, match: null, playerId: players[0].id }],
       bowling: [], didNotBat: [],
