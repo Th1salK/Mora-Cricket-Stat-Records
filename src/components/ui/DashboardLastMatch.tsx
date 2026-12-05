@@ -22,7 +22,7 @@ export function DashboardLastMatch({ match, className }: { match: MatchListRow; 
       <ResultBadge outcome={match.outcome} internal={match.isInternal} />
     </div>
     <dl className="space-y-3">
-      <div className="flex items-center justify-between gap-3"><dt className="min-w-0 text-sm font-semibold">Mora CC</dt><dd><Score innings={match.mora} /></dd></div>
+      <div className="flex items-center justify-between gap-3"><dt className="min-w-0 text-sm font-semibold">University of Moratuwa</dt><dd><Score innings={match.mora} /></dd></div>
       <div className="flex items-center justify-between gap-3"><dt className="min-w-0 truncate text-sm font-semibold text-text-secondary" title={match.opponent}>{match.opponent}</dt><dd className="shrink-0"><Score innings={match.opposition} /></dd></div>
     </dl>
     <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
